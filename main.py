@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 # Version tag for the entered artwork; bumped per version.
-ARTWORK_VERSION = "v2 grey cat giant noodle cup"
+ARTWORK_VERSION = "v3 orange MISO name-tag scan"
 
 # PNG files start with this fixed eight-byte signature.
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
