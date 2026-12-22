@@ -13,12 +13,11 @@ artwork is missing or is not actually a PNG.
 """
 
 import os
-import shutil
 import sys
 from pathlib import Path
 
 # Version tag for the entered artwork; bumped per version.
-ARTWORK_VERSION = "v1 tuxedo manager banana scan"
+ARTWORK_VERSION = "v2 grey cat giant noodle cup"
 
 # PNG files start with this fixed eight-byte signature.
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
